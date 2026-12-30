@@ -1,0 +1,6 @@
+# Files GitHub Pages must not publish. Making the repo private does not hide
+# them: anything not listed here is served at luketomasovic.com/<path>.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - scripts

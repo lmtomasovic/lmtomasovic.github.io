@@ -97,7 +97,10 @@ there is nothing to configure. This section is just a record of how it works.
 
 ### How it is wired up
 
-- Repository: `lmtomasovic/lmtomasovic.github.io` (public)
+- Repository: `lmtomasovic/lmtomasovic.github.io`. It can only be private while the
+  GitHub account is on Pro (or a higher plan). On the free plan, going private takes the site down.
+- `_config.yml` lists files that must not be published on the site. A private
+  repository does not hide them; that list does.
 - GitHub Pages serves the `main` branch from the root, with Enforce HTTPS on
 - The `CNAME` file in this folder is what points Pages at the custom domain. Do not delete it.
 - DNS is at Cloudflare: four `A` records on `@` pointing at GitHub
